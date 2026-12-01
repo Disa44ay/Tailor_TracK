@@ -240,23 +240,6 @@ on pull requests.
 
 A change is only ready to merge when both jobs pass.
 
-## Installing the diagram skill (Claude Code)
-
-The diagrams in `docs/diagrams` were made with the `diagram-design` skill. To
-install it globally on this machine:
-
-1. Put the skill's files in a folder on the E: drive, for example `E:\Ghorar Dim\claude-skills\diagram-design`.
-2. Make a directory junction from Claude Code's skills folder to that folder, so Claude Code finds the skill:
-
-```powershell
-New-Item -ItemType Junction -Path "$env:USERPROFILE\.claude\skills\diagram-design" -Target "E:\Ghorar Dim\claude-skills\diagram-design"
-```
-
-3. Start a new Claude Code session. The skill then appears in the skill list
-   as `diagram-design`.
-
-The junction keeps the files on E:, as CLAUDE.md requires.
-
 ## Git workflow
 
 `main` stays clean and deployable at all times. All work happens on a
